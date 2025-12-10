@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3es</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <style>
+        .navigation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--color-surface);
+            border-bottom: 1px solid var(--color-border);
+            padding: var(--spacing-md);
+            display: flex;
+            gap: var(--spacing-sm);
+            z-index: 1000;
+        }
+        .nav-button {
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: var(--color-bg-muted);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: all var(--transition-duration) var(--transition-easing);
+        }
+        .nav-button:hover {
+            background: var(--color-primary);
+            color: white;
+        }
+        .nav-button.active {
+            background: var(--color-primary);
+            color: white;
+        }
+        .frame-viewer {
+            margin-top: 80px;
+            width: 100%;
+            height: calc(100vh - 80px);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="navigation">
+        <button class="nav-button active" data-frame="frames/jsjsj.html">Jsjsj</button>
+        <button class="nav-button" data-frame="frames/home.html">Home</button>
+    </div>
+    <iframe id="frame-viewer" class="frame-viewer" src="frames/jsjsj.html"></iframe>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
